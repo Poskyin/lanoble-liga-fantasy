@@ -454,6 +454,41 @@
       "usuario": "nikiscossj",
       "puntos": 66,
       "provisional": false
+    },
+    {
+      "jornada": 14,
+      "posicion": 1,
+      "usuario": "Poskyin_RPB",
+      "puntos": 94,
+      "provisional": false
+    },
+    {
+      "jornada": 14,
+      "posicion": 2,
+      "usuario": "nikiscossj",
+      "puntos": 71,
+      "provisional": false
+    },
+    {
+      "jornada": 14,
+      "posicion": 3,
+      "usuario": "MrPipita20",
+      "puntos": 69,
+      "provisional": false
+    },
+    {
+      "jornada": 14,
+      "posicion": 4,
+      "usuario": "Fer2201",
+      "puntos": 53,
+      "provisional": false
+    },
+    {
+      "jornada": 14,
+      "posicion": 5,
+      "usuario": "Dani88",
+      "puntos": 0,
+      "provisional": false
     }
   ],
   "clausulazos": [
@@ -926,6 +961,16 @@
       "exonera": false,
       "tipo": "Clausulazo",
       "periodo": "Semana 13"
+    },
+    {
+      "fecha": "2026-12-01T09:29:15",
+      "comprador": "Gabriel Tarcaya",
+      "vendedor": "Ferxo",
+      "jugador": "Mbappé",
+      "importe": 248,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 17"
     }
   ],
   "periodos": [
@@ -1252,7 +1297,7 @@
       "maximo": 4
     }
   ],
-  "copiaDe": "2026-11-26",
+  "copiaDe": "2026-12-02",
   "sanciones": [
     {
       "fecha": "",
