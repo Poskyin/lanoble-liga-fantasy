@@ -489,6 +489,41 @@
       "usuario": "Dani88",
       "puntos": 0,
       "provisional": false
+    },
+    {
+      "jornada": 15,
+      "posicion": 1,
+      "usuario": "MrPipita20",
+      "puntos": 67,
+      "provisional": false
+    },
+    {
+      "jornada": 15,
+      "posicion": 2,
+      "usuario": "Dani88",
+      "puntos": 59,
+      "provisional": false
+    },
+    {
+      "jornada": 15,
+      "posicion": 3,
+      "usuario": "Fer2201",
+      "puntos": 58,
+      "provisional": false
+    },
+    {
+      "jornada": 15,
+      "posicion": 4,
+      "usuario": "Poskyin_RPB",
+      "puntos": 55,
+      "provisional": false
+    },
+    {
+      "jornada": 15,
+      "posicion": 5,
+      "usuario": "nikiscossj",
+      "puntos": 54,
+      "provisional": false
     }
   ],
   "clausulazos": [
@@ -971,6 +1006,146 @@
       "exonera": false,
       "tipo": "Clausulazo",
       "periodo": "Semana 17"
+    },
+    {
+      "fecha": "2026-12-07T12:00:00",
+      "comprador": "Gabriel Tarcaya",
+      "vendedor": "Daniel Almagro",
+      "jugador": "Cucho",
+      "importe": 21.6,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-07T12:01:00",
+      "comprador": "Gabriel Tarcaya",
+      "vendedor": "Ferxo",
+      "jugador": "M. Loureiro",
+      "importe": 1.7,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-07T12:02:00",
+      "comprador": "Ferxo",
+      "vendedor": "Gabriel Tarcaya",
+      "jugador": "G. Bouaré",
+      "importe": 1,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-07T12:03:00",
+      "comprador": "Daniel Almagro",
+      "vendedor": "Alejandro Antequera",
+      "jugador": "Tárrega",
+      "importe": 14.1,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-08T12:00:00",
+      "comprador": "Nicolás Figueroa",
+      "vendedor": "Ferxo",
+      "jugador": "Arda Güler",
+      "importe": 180.5,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-08T12:01:00",
+      "comprador": "Nicolás Figueroa",
+      "vendedor": "Alejandro Antequera",
+      "jugador": "Rubén García",
+      "importe": 25.1,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-08T12:02:00",
+      "comprador": "Alejandro Antequera",
+      "vendedor": "Nicolás Figueroa",
+      "jugador": "Julián Álvarez",
+      "importe": 119.7,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-08T12:03:00",
+      "comprador": "Ferxo",
+      "vendedor": "Nicolás Figueroa",
+      "jugador": "Kike Salas",
+      "importe": 57.5,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-09T12:00:00",
+      "comprador": "Gabriel Tarcaya",
+      "vendedor": "Alejandro Antequera",
+      "jugador": "A. Fortuño",
+      "importe": 35,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-09T12:01:00",
+      "comprador": "Alejandro Antequera",
+      "vendedor": "Daniel Almagro",
+      "jugador": "Emil Audero",
+      "importe": 15.1,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-09T12:02:00",
+      "comprador": "Daniel Almagro",
+      "vendedor": "Nicolás Figueroa",
+      "jugador": "P. Campos",
+      "importe": 1,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-09T12:03:00",
+      "comprador": "Daniel Almagro",
+      "vendedor": "Gabriel Tarcaya",
+      "jugador": "Redondo",
+      "importe": 3.7,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-10T16:34:00",
+      "comprador": "Nicolás Figueroa",
+      "vendedor": "Ferxo",
+      "jugador": "Huijsen",
+      "importe": 81.9,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
+    },
+    {
+      "fecha": "2026-12-10T16:35:00",
+      "comprador": "Nicolás Figueroa",
+      "vendedor": "Ferxo",
+      "jugador": "Marrero",
+      "importe": 1,
+      "exonera": false,
+      "tipo": "Clausulazo",
+      "periodo": "Semana 18"
     }
   ],
   "periodos": [
@@ -1297,7 +1472,7 @@
       "maximo": 4
     }
   ],
-  "copiaDe": "2026-12-02",
+  "copiaDe": "2026-12-11",
   "sanciones": [
     {
       "fecha": "",
