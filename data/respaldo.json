@@ -524,6 +524,41 @@
       "usuario": "nikiscossj",
       "puntos": 54,
       "provisional": false
+    },
+    {
+      "jornada": 16,
+      "posicion": 1,
+      "usuario": "nikiscossj",
+      "puntos": 110,
+      "provisional": false
+    },
+    {
+      "jornada": 16,
+      "posicion": 2,
+      "usuario": "Fer2201",
+      "puntos": 105,
+      "provisional": false
+    },
+    {
+      "jornada": 16,
+      "posicion": 3,
+      "usuario": "Poskyin_RPB",
+      "puntos": 69,
+      "provisional": false
+    },
+    {
+      "jornada": 16,
+      "posicion": 4,
+      "usuario": "MrPipita20",
+      "puntos": 58,
+      "provisional": false
+    },
+    {
+      "jornada": 16,
+      "posicion": 5,
+      "usuario": "Dani88",
+      "puntos": 36,
+      "provisional": false
     }
   ],
   "clausulazos": [
@@ -1472,7 +1507,7 @@
       "maximo": 4
     }
   ],
-  "copiaDe": "2026-12-11",
+  "copiaDe": "2026-12-18",
   "sanciones": [
     {
       "fecha": "",
